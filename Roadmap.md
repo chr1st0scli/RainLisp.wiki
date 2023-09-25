@@ -1,5 +1,6 @@
 # Future Ideas
 
+- Add extension methods on EvaluationResult to make RainLisp easier to be consumed by other .NET systems.
 - Add another parse-number flavor, so that it accepts a locale name. Example call: `(parse-number "2345,6789" "el-GR")`
 - Add ceiling and floor to complement the `round` primitive.
 - Provide a way to include other source files.
